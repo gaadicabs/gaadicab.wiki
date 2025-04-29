@@ -1,6 +1,6 @@
 # Gaadi cab logo
 
-"Best price. [cabbazar review](https://www.gaadicab.com/)."
+"Best price. [Gaadicab review](https://www.gaadicab.com/)."
 
     Himani Tomer
 
